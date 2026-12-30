@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Hero Preview (Light Theme)">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#9A6A12" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#9A6A12" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="#F3ECE0"/>
+  <rect width="1280" height="720" fill="url(#glow)"/>
+  <rect x="20" y="20" width="1240" height="680" rx="20" fill="none" stroke="#C9B99F" stroke-width="2.5" stroke-dasharray="12 10"/>
+  
+      <rect x="64" y="130" width="760" height="440" rx="18" fill="rgba(29,26,24,0.06)" stroke="#C9B99F" stroke-width="2"/>
+      <rect x="92" y="160" width="704" height="200" rx="12" fill="rgba(29,26,24,0.06)"/>
+      <rect x="92" y="388" width="160" height="146" rx="10" fill="rgba(29,26,24,0.06)"/>
+      <rect x="272" y="388" width="160" height="146" rx="10" fill="rgba(29,26,24,0.06)"/>
+      <rect x="452" y="388" width="160" height="146" rx="10" fill="rgba(29,26,24,0.06)"/>
+      <rect x="632" y="388" width="164" height="146" rx="10" fill="rgba(29,26,24,0.06)"/>
+      <rect x="860" y="210" width="356" height="360" rx="18" fill="rgba(29,26,24,0.06)" stroke="#C9B99F" stroke-width="2"/>
+      <rect x="886" y="242" width="304" height="140" rx="10" fill="rgba(29,26,24,0.06)"/>
+      <rect x="886" y="404" width="142" height="130" rx="8" fill="rgba(29,26,24,0.06)"/>
+      <rect x="1048" y="404" width="142" height="130" rx="8" fill="rgba(29,26,24,0.06)"/>
+    
+  <g transform="translate(618 144) scale(0.086)">
+    <polygon points="104,120 196,120 296,284 250,284" fill="#1D1A18"/>
+    <polygon points="408,120 316,120 216,284 262,284" fill="#9A6A12"/>
+    <rect x="206" y="284" width="100" height="108" fill="#1D1A18"/>
+    <rect x="170" y="318" width="172" height="40" rx="6" fill="#9A6A12"/>
+  </g>
+  <rect x="190" y="206" width="900" height="309" rx="18" fill="#FFFDF8" fill-opacity="0.94" stroke="#9A6A12" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="525" y="232" width="230" height="32" rx="16" fill="rgba(154,106,18,0.12)" stroke="#9A6A12" stroke-opacity="0.5" stroke-width="1"/>
+  <text x="640" y="253" text-anchor="middle" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="13" font-weight="700" letter-spacing="1.2" fill="#9A6A12">IMAGE PLACEHOLDER</text>
+  <text x="640" y="298" text-anchor="middle" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="34" font-weight="700" fill="#1D1A18">Hero Preview (Light Theme)</text>
+  <text x="640" y="338" text-anchor="middle" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="22" fill="#5C5248">Same TV + Windows desktop showcase framing for light mode visitors.</text>
+  <text x="640" y="371" text-anchor="middle" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="22" fill="#5C5248">A crisp dark-app screenshot inside a warm light canvas also works great.</text>
+  <text x="640" y="404" text-anchor="middle" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="22" fill="#5C5248">Recommended export: 1280x720 WebP or PNG (16:9).</text>
+  <text x="640" y="487" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="15" fill="#9A6A12">Replace: docs/public/placeholders/hero-tv-desktop-light.svg  (1280x720)</text>
+</svg>

@@ -1,0 +1,96 @@
+---
+layout: home
+title: Home
+titleTemplate: Youkata — Built for the big screen.
+
+hero:
+  name: Youkata
+  text: Built for the big screen.
+  tagline: Stream anime, movies, and TV with D-pad navigation, automatic tracking, soft subtitles, and local-first privacy on Android TV, Android, and Windows.
+  image:
+    light: /placeholders/hero-tv-desktop-light.svg
+    dark: /placeholders/hero-tv-desktop-dark.svg
+    alt: Youkata Hero Preview Placeholder (Android TV and Windows Desktop)
+  actions:
+    - theme: brand
+      text: Download Youkata
+      link: /download/
+    - theme: alt
+      text: Get started
+      link: /docs/getting-started
+
+features:
+  - title: Android TV & Desktop
+    details: Purpose-built D-pad focus navigation, Google TV Play Next channels, plus Android mobile and Windows desktop builds.
+    icon: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>'
+    link: /docs/getting-started
+    linkText: Install guides
+  - title: Tracking & Sync
+    details: Connect Trakt, AniList, and MyAnimeList to sync watchlists, Continue Watching, and playback progress across devices.
+    icon: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 1-15 6.7L3 16"/><path d="M3 12a9 9 0 0 1 15-6.7L21 8"/><path d="M3 21v-5h5"/><path d="M21 3v5h-5"/></svg>'
+    link: /docs/tracking
+    linkText: Setup tracking
+  - title: Smart Playback & Auto-Skip
+    details: Auto-skip intros, outros, and filler episodes with adjustable playback speed (0.5x–3.0x) and screen fit modes.
+    icon: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 4 15 12 5 20 5 4"/><line x1="19" y1="5" x2="19" y2="19"/></svg>'
+    link: /docs/playback-subtitles
+    linkText: Playback options
+  - title: Advanced Subtitles
+    details: Customize ASS/SSA and VTT soft-subtitle styling and auto-translate captions across 134 languages on supported titles.
+    icon: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="6" y1="12" x2="10" y2="12"/><line x1="14" y1="12" x2="18" y2="12"/><line x1="6" y1="16" x2="14" y2="16"/></svg>'
+    link: /docs/playback-subtitles
+    linkText: Subtitle guide
+  - title: Discovery & Schedule
+    details: Browse curated home shelves, recommendations, weekly airing schedules, and advanced filters by genre, year, and format.
+    icon: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>'
+    link: /docs/navigation
+    linkText: Explore UI
+  - title: Local-First Privacy
+    details: No central user-data server. Watch history, watchlists, and tokens stay on your device with built-in ad and analytics blocking.
+    icon: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>'
+    link: /privacy/
+    linkText: Privacy policy
+---
+
+<div class="yk-home-band">
+  <div class="yk-section-head">
+    <LatestBadge />
+    <h2 style="margin-top: 1rem;">Preview Gallery</h2>
+    <p>Placeholder frames below mark each real app screenshot slot so you can drop in final captures later without changing layout.</p>
+  </div>
+
+  <div class="yk-gallery-grid">
+    <ScreenshotFrame
+      src="/placeholders/screenshot-home-tv.svg"
+      alt="Android TV Home and shelves placeholder"
+      caption="Android TV / Google TV Home screen with featured banner, Continue Watching, and poster shelves."
+    />
+    <ScreenshotFrame
+      src="/placeholders/screenshot-player-subtitles.svg"
+      alt="Video player and soft subtitles placeholder"
+      caption="Player interface with styled ASS/VTT soft subtitles, playback controls, and Skip Intro button."
+    />
+    <ScreenshotFrame
+      src="/placeholders/screenshot-search-discovery.svg"
+      alt="Search and discovery hub placeholder"
+      caption="Advanced Search, on-screen TV keyboard, genre/year filters, and weekly airing schedule."
+    />
+    <ScreenshotFrame
+      src="/placeholders/screenshot-tracking-trakt.svg"
+      alt="Tracking and sync placeholder"
+      caption="Trakt QR pairing, AniList, and MyAnimeList sync inside Settings → Integration."
+    />
+  </div>
+
+  <div class="yk-cta-band">
+    <div>
+      <h2>Ready to install Youkata?</h2>
+      <p>Grab the latest Android APK (3 mirrors) or Windows installer, or try the newest Beta builds.</p>
+    </div>
+    <div class="yk-cta-actions">
+      <a href="/download/" class="yk-btn yk-btn-primary">Go to Downloads</a>
+      <a href="/faq/" class="yk-btn yk-btn-alt">Read FAQ</a>
+      <a href="https://discord.gg/hcpskm2aWm" target="_blank" rel="noopener noreferrer" class="yk-btn yk-btn-alt">Join Discord</a>
+    </div>
+  </div>
+</div>

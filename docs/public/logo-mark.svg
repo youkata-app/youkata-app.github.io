@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Youkata">
+  <rect width="512" height="512" rx="108" fill="#1D1A18"/>
+  <polygon points="104,120 196,120 296,284 250,284" fill="#F1E6D3"/>
+  <polygon points="408,120 316,120 216,284 262,284" fill="#E2AE4A"/>
+  <rect x="206" y="284" width="100" height="108" fill="#F1E6D3"/>
+  <rect x="170" y="318" width="172" height="40" rx="6" fill="#E2AE4A"/>
+</svg>

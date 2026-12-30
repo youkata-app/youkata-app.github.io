@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1280" width="720" height="1280" role="img" aria-label="Android Phone &amp; Tablet">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#E2AE4A" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#E2AE4A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="720" height="1280" fill="#1A1613"/>
+  <rect width="720" height="1280" fill="url(#glow)"/>
+  <rect x="20" y="20" width="680" height="1240" rx="20" fill="none" stroke="#4A4035" stroke-width="2.5" stroke-dasharray="12 10"/>
+  
+      <rect x="90" y="120" width="540" height="1040" rx="36" fill="rgba(241,230,211,0.05)" stroke="#4A4035" stroke-width="2"/>
+      <rect x="128" y="176" width="464" height="260" rx="16" fill="rgba(241,230,211,0.05)"/>
+      <rect x="128" y="468" width="218" height="260" rx="12" fill="rgba(241,230,211,0.05)"/>
+      <rect x="374" y="468" width="218" height="260" rx="12" fill="rgba(241,230,211,0.05)"/>
+      <rect x="128" y="760" width="464" height="84" rx="12" fill="rgba(241,230,211,0.05)"/>
+      <rect x="128" y="868" width="464" height="84" rx="12" fill="rgba(241,230,211,0.05)"/>
+      <rect x="128" y="976" width="464" height="84" rx="12" fill="rgba(241,230,211,0.05)"/>
+    
+  <g transform="translate(338 413) scale(0.086)">
+    <polygon points="104,120 196,120 296,284 250,284" fill="#F1E6D3"/>
+    <polygon points="408,120 316,120 216,284 262,284" fill="#E2AE4A"/>
+    <rect x="206" y="284" width="100" height="108" fill="#F1E6D3"/>
+    <rect x="170" y="318" width="172" height="40" rx="6" fill="#E2AE4A"/>
+  </g>
+  <rect x="70" y="475" width="580" height="330" rx="18" fill="#221D19" fill-opacity="0.94" stroke="#E2AE4A" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="245" y="501" width="230" height="32" rx="16" fill="rgba(226,174,74,0.14)" stroke="#E2AE4A" stroke-opacity="0.5" stroke-width="1"/>
+  <text x="360" y="522" text-anchor="middle" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="13" font-weight="700" letter-spacing="1.2" fill="#E2AE4A">SCREENSHOT SLOT 6</text>
+  <text x="360" y="567" text-anchor="middle" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="30" font-weight="700" fill="#F1E6D3">Android Phone &amp; Tablet</text>
+  <text x="360" y="607" text-anchor="middle" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="20" fill="#B8AA96">Portrait screenshot showing Youkata</text>
+  <text x="360" y="637" text-anchor="middle" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="20" fill="#B8AA96">running on Android phone/tablet:</text>
+  <text x="360" y="667" text-anchor="middle" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="20" fill="#B8AA96">Home feed, show details, or episode list.</text>
+  <text x="360" y="697" text-anchor="middle" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="20" fill="#B8AA96">Recommended: 720x1280 (9:16).</text>
+  <text x="360" y="777" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="15" fill="#E2AE4A">Replace: docs/public/placeholders/screenshot-mobile-ui.svg  (720x1280)</text>
+</svg>
