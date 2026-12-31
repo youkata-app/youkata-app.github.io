@@ -3,7 +3,7 @@
     <a href="https://github.com/youkata-app/rc-store/releases/tag/youkata-1.0.0" target="_blank" rel="noopener noreferrer" class="yk-mirror-card">
       <strong>GitHub · Latest Release</strong>
       <span>youkata-app/rc-store</span>
-      <p>Android APK plus Windows x64 and ARM64 installers &amp; portable zips.</p>
+      <p>Android APK plus Windows &amp; Linux (x64 and ARM64) builds.</p>
     </a>
     <a href="https://gitlab.com/jitendhull/rc-store/-/releases" target="_blank" rel="noopener noreferrer" class="yk-mirror-card">
       <strong>GitLab · Mirror</strong>

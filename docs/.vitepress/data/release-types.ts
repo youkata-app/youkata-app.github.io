@@ -20,6 +20,11 @@ export interface StableRelease {
     readonly detail: string
     readonly url: string
   }[]
+  readonly linuxDownloads: readonly {
+    readonly label: string
+    readonly detail: string
+    readonly url: string
+  }[]
   readonly notes: readonly string[]
   readonly source: 'live' | 'fallback'
 }

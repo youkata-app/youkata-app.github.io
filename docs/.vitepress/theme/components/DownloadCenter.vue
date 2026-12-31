@@ -161,6 +161,27 @@ onMounted(() => {
             Hosted on GitHub Releases. Includes automatic in-app update checking.
           </p>
         </div>
+
+        <div class="yk-dl-box yk-dl-box-wide">
+          <div class="yk-dl-title">
+            <strong>Linux Desktop (x64 &amp; ARM64)</strong>
+            <span class="yk-size">Debian/Ubuntu .deb &amp; Portable .tar.gz</span>
+          </div>
+          <div class="yk-extra-links" aria-label="Linux downloads">
+            <a
+              v-for="item in feed.stable.linuxDownloads"
+              :key="item.url"
+              :href="item.url"
+              class="yk-mirror-btn yk-link-pill"
+              rel="noopener noreferrer"
+            >
+              {{ item.label }} · {{ item.detail }}
+            </a>
+          </div>
+          <p class="yk-note">
+            Hosted on GitHub Releases only. (.rpm builds are not included in this release.)
+          </p>
+        </div>
       </div>
 
       <div v-if="feed.stable.notes.length" class="yk-notes-box">
@@ -332,6 +353,10 @@ onMounted(() => {
   text-decoration: none !important;
   display: inline-flex;
   align-items: center;
+}
+
+.yk-dl-box-wide {
+  grid-column: 1 / -1;
 }
 
 .yk-note {

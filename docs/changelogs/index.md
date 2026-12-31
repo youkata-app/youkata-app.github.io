@@ -9,7 +9,7 @@ Release notes for the current official Youkata build.
 
 ## Youkata v1.0.0
 
-*Released: December 31, 2026 · Android APK (7.5 MB) & Windows x64 / ARM64 Installers & Portable Zips*
+*Released: December 31, 2026 · Android APK (7.5 MB), Windows (x64 / ARM64) & Linux (x64 / ARM64 .deb & .tar.gz)*
 
 ::: info Beta testers
 Youkata v1.0.0 is signed with the new dedicated Youkata release keystore. Uninstall any older debug-signed Youkata beta build once before installing v1.0.0.

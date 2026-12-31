@@ -101,6 +101,32 @@ export async function fetchStableRelease(): Promise<StableRelease> {
           },
         ]
 
+  const linuxDownloads =
+    data.appver === FALLBACK_RELEASE_FEED.stable.version
+      ? FALLBACK_RELEASE_FEED.stable.linuxDownloads
+      : [
+          {
+            label: 'x64 (.deb)',
+            detail: 'Debian/Ubuntu',
+            url: `${baseReleaseUrl}/youkata_${data.appver}_amd64.deb`,
+          },
+          {
+            label: 'x64 Portable (.tar.gz)',
+            detail: 'Portable',
+            url: `${baseReleaseUrl}/youkata-${data.appver}-linux-x64.tar.gz`,
+          },
+          {
+            label: 'ARM64 (.deb)',
+            detail: 'Debian/Ubuntu',
+            url: `${baseReleaseUrl}/youkata_${data.appver}_arm64.deb`,
+          },
+          {
+            label: 'ARM64 Portable (.tar.gz)',
+            detail: 'Portable',
+            url: `${baseReleaseUrl}/youkata-${data.appver}-linux-arm64.tar.gz`,
+          },
+        ]
+
   return {
     version: data.appver,
     buildCode:
@@ -116,6 +142,7 @@ export async function fetchStableRelease(): Promise<StableRelease> {
         : 'x64 .exe',
     windowsUrl: winUrl,
     windowsDownloads,
+    linuxDownloads,
     notes: parseNotes(data.appnote),
     source: 'live',
   }

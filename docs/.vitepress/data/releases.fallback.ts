@@ -56,6 +56,28 @@ export const FALLBACK_RELEASE_FEED: ReleaseFeed = {
         url: 'https://github.com/youkata-app/rc-store/releases/download/youkata-1.0.0/Youkata-win32-arm64-portable.zip',
       },
     ],
+    linuxDownloads: [
+      {
+        label: 'x64 (.deb)',
+        detail: '87 MB',
+        url: 'https://github.com/youkata-app/rc-store/releases/download/youkata-1.0.0/youkata_1.0.0_amd64.deb',
+      },
+      {
+        label: 'x64 Portable (.tar.gz)',
+        detail: '113 MB',
+        url: 'https://github.com/youkata-app/rc-store/releases/download/youkata-1.0.0/youkata-1.0.0-linux-x64.tar.gz',
+      },
+      {
+        label: 'ARM64 (.deb)',
+        detail: '86 MB',
+        url: 'https://github.com/youkata-app/rc-store/releases/download/youkata-1.0.0/youkata_1.0.0_arm64.deb',
+      },
+      {
+        label: 'ARM64 Portable (.tar.gz)',
+        detail: '113 MB',
+        url: 'https://github.com/youkata-app/rc-store/releases/download/youkata-1.0.0/youkata-1.0.0-linux-arm64.tar.gz',
+      },
+    ],
     notes: [
       'First stable public release of Youkata (com.jaggudon.youkata), signed with a dedicated release keystore.',
       'First-run setup experience (OOBE) with dashboard layout selection, genres, and source preferences.',
