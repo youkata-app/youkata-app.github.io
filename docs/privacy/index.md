@@ -50,4 +50,4 @@ We may update this Privacy Policy from time to time. Any updates will be reflect
 
 ## 6. Contact
 
-If you have questions about this Privacy Policy, contact **jitendhull@proton.me** or ask in the [Youkata Discord server](https://discord.gg/hcpskm2aWm).
+If you have questions about this Privacy Policy, contact **youkata.likewise192@passinbox.com** or ask in the [Youkata Discord server](https://discord.gg/hcpskm2aWm).
