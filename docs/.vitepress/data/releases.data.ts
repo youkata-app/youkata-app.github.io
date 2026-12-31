@@ -78,6 +78,29 @@ export async function fetchStableRelease(): Promise<StableRelease> {
     ? data.winurl
     : FALLBACK_RELEASE_FEED.stable.windowsUrl
 
+  const baseReleaseUrl = `https://github.com/youkata-app/rc-store/releases/download/youkata-${data.appver}`
+  const windowsDownloads =
+    data.appver === FALLBACK_RELEASE_FEED.stable.version
+      ? FALLBACK_RELEASE_FEED.stable.windowsDownloads
+      : [
+          { label: 'x64 Installer (.exe)', detail: 'Setup', url: winUrl },
+          {
+            label: 'x64 Portable (.zip)',
+            detail: 'Portable',
+            url: `${baseReleaseUrl}/Youkata-win32-x64-portable.zip`,
+          },
+          {
+            label: 'ARM64 Installer (.exe)',
+            detail: 'Setup',
+            url: `${baseReleaseUrl}/youkata-${data.appver}-setup-arm64.exe`,
+          },
+          {
+            label: 'ARM64 Portable (.zip)',
+            detail: 'Portable',
+            url: `${baseReleaseUrl}/Youkata-win32-arm64-portable.zip`,
+          },
+        ]
+
   return {
     version: data.appver,
     buildCode:
@@ -92,6 +115,7 @@ export async function fetchStableRelease(): Promise<StableRelease> {
         ? FALLBACK_RELEASE_FEED.stable.windowsSize
         : 'x64 .exe',
     windowsUrl: winUrl,
+    windowsDownloads,
     notes: parseNotes(data.appnote),
     source: 'live',
   }

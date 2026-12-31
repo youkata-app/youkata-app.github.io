@@ -136,16 +136,27 @@ onMounted(() => {
 
         <div class="yk-dl-box">
           <div class="yk-dl-title">
-            <strong>Windows Desktop (x64)</strong>
-            <span class="yk-size">{{ feed.stable.windowsSize }} · Setup Installer</span>
+            <strong>Windows Desktop (x64 &amp; ARM64)</strong>
+            <span class="yk-size">{{ feed.stable.windowsSize }} · Setup &amp; Portable</span>
           </div>
           <a
             :href="feed.stable.windowsUrl"
             class="yk-btn yk-btn-alt yk-btn-full"
             rel="noopener noreferrer"
           >
-            Download for Windows (.exe)
+            Download for Windows x64 (.exe)
           </a>
+          <div class="yk-extra-links" aria-label="More Windows downloads">
+            <a
+              v-for="item in feed.stable.windowsDownloads.slice(1)"
+              :key="item.url"
+              :href="item.url"
+              class="yk-mirror-btn yk-link-pill"
+              rel="noopener noreferrer"
+            >
+              {{ item.label }} · {{ item.detail }}
+            </a>
+          </div>
           <p class="yk-note">
             Hosted on GitHub Releases. Includes automatic in-app update checking.
           </p>
@@ -309,6 +320,18 @@ onMounted(() => {
   border-color: var(--vp-c-brand-1);
   color: var(--vp-c-brand-1);
   background: var(--vp-c-brand-soft);
+}
+
+.yk-extra-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.yk-link-pill {
+  text-decoration: none !important;
+  display: inline-flex;
+  align-items: center;
 }
 
 .yk-note {

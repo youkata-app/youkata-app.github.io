@@ -15,6 +15,11 @@ export interface StableRelease {
   readonly androidMirrors: readonly MirrorAsset[]
   readonly windowsSize: string
   readonly windowsUrl: string
+  readonly windowsDownloads: readonly {
+    readonly label: string
+    readonly detail: string
+    readonly url: string
+  }[]
   readonly notes: readonly string[]
   readonly source: 'live' | 'fallback'
 }
