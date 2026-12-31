@@ -8,9 +8,8 @@ hero:
   text: Built for the big screen.
   tagline: Stream anime, movies, and TV with D-pad navigation, automatic tracking, soft subtitles, and local-first privacy on Android TV, Android, and Windows.
   image:
-    light: /placeholders/hero-tv-desktop-light.svg
-    dark: /placeholders/hero-tv-desktop-dark.svg
-    alt: Youkata Hero Preview Placeholder (Android TV and Windows Desktop)
+    src: /screenshots/home-tv.webp
+    alt: Youkata Home screen on Android TV showing featured banner and poster shelves
   actions:
     - theme: brand
       text: Download Youkata
@@ -55,30 +54,30 @@ features:
 <div class="yk-home-band">
   <div class="yk-section-head">
     <LatestBadge />
-    <h2 style="margin-top: 1rem;">Preview Gallery</h2>
-    <p>Placeholder frames below mark each real app screenshot slot so you can drop in final captures later without changing layout.</p>
+    <h2 style="margin-top: 1rem;">Screenshots</h2>
+    <p>Captured directly on Android TV (1080p). Desktop, phone, active playback, and tracking slots stay labeled until captured.</p>
   </div>
 
   <div class="yk-gallery-grid">
     <ScreenshotFrame
-      src="/placeholders/screenshot-home-tv.svg"
-      alt="Android TV Home and shelves placeholder"
-      caption="Android TV / Google TV Home screen with featured banner, Continue Watching, and poster shelves."
+      src="/screenshots/show-details-tv.webp"
+      alt="Youkata show details modal on Android TV"
+      caption="Show details modal with rating, synopsis, episode selector, Play Episode, and Watchlist controls."
     />
     <ScreenshotFrame
-      src="/placeholders/screenshot-player-subtitles.svg"
-      alt="Video player and soft subtitles placeholder"
-      caption="Player interface with styled ASS/VTT soft subtitles, playback controls, and Skip Intro button."
+      src="/screenshots/airing-schedule-tv.webp"
+      alt="Youkata airing schedule on Android TV"
+      caption="Daily Airing Schedule grid showing release times and crisp D-pad focus."
     />
     <ScreenshotFrame
-      src="/placeholders/screenshot-search-discovery.svg"
-      alt="Search and discovery hub placeholder"
-      caption="Advanced Search, on-screen TV keyboard, genre/year filters, and weekly airing schedule."
+      src="/screenshots/search-keyboard-tv.webp"
+      alt="Youkata TV search keyboard and filters"
+      caption="On-screen TV virtual keyboard, numpad, and Filter button for fast remote searching."
     />
     <ScreenshotFrame
-      src="/placeholders/screenshot-tracking-trakt.svg"
-      alt="Tracking and sync placeholder"
-      caption="Trakt QR pairing, AniList, and MyAnimeList sync inside Settings → Integration."
+      src="/screenshots/settings-subtitles-tv.webp"
+      alt="Youkata subtitle and stream settings on Android TV"
+      caption="Settings sidebar featuring Subtitle Language, Subtitle Style, ASS animation quality, and stream preferences."
     />
   </div>
 

@@ -8,9 +8,9 @@ description: Navigate Youkata with an Android TV remote, explore Discovery Hub, 
 Youkata is built around fast, predictable **D-pad spatial navigation** so every shelf, filter, and player control feels natural with a TV remote.
 
 <ScreenshotFrame
-  src="/placeholders/screenshot-search-discovery.svg"
-  alt="Search and discovery hub placeholder"
-  caption="Search & Discovery Hub showing genre, year, and format filters plus the TV keyboard."
+  src="/screenshots/search-keyboard-tv.webp"
+  alt="Youkata TV search keyboard and filters"
+  caption="Search screen with on-screen TV virtual keyboard, numpad, and Filter button."
 />
 
 ## Home Shelves
@@ -34,6 +34,12 @@ Browse organized rows right from the Home screen:
 
 - Track currently airing episodes by day inside the **Airing Schedule**.
 - Reorder and manage lists to keep your favorite rows up front.
+
+<ScreenshotFrame
+  src="/screenshots/airing-schedule-tv.webp"
+  alt="Youkata airing schedule on Android TV"
+  caption="Daily Airing Schedule grid showing release times with D-pad focus highlight."
+/>
 
 ## Remote & Back Button Basics
 
