@@ -94,7 +94,7 @@ features:
   <div class="yk-cta-band">
     <div>
       <h2>Ready to install Youkata?</h2>
-      <p>Grab the latest Android APK (3 mirrors) or Windows installer, or try the newest Beta builds.</p>
+      <p>Grab the latest Android APK (3 mirrors) or Windows x64 installer.</p>
     </div>
     <div class="yk-cta-actions">
       <a href="/download/" class="yk-btn yk-btn-primary">Go to Downloads</a>

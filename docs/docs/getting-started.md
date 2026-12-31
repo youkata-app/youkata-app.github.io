@@ -41,10 +41,9 @@ Youkata is designed primarily for 10-foot TV screens and D-pad remotes. It runs 
 
 ## Windows Desktop
 
-- **Stable:** Download the **Windows x64 Setup (`.exe`)** from [Downloads](/download/).
-- **Beta (ARM64 or Portable):** Grab the latest `win-x64` or `win-arm64` Setup (`.exe`) or Portable (`.zip`) under Beta Builds on [Downloads](/download/).
+Download the latest **Windows x64 Setup (`.exe`)** from [Downloads](/download/).
 
-1. Run the installer (or extract the portable `.zip` into its own folder).
+1. Run the installer.
 2. If Windows SmartScreen appears, click **More info → Run anyway** (only for official downloads from links on this site).
 3. Launch **Youkata**.
 

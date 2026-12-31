@@ -1,6 +1,6 @@
 ---
 title: Updates & Mirrors
-description: How Youkata handles in-app updates, OTA JS bundle updates, failover mirrors, and Stable vs Beta channels.
+description: How Youkata handles in-app updates, OTA JS bundle updates, and failover download mirrors.
 ---
 
 # Updates & Mirrors
@@ -13,12 +13,9 @@ Youkata keeps updates simple and resilient using **three mirrored hosts** plus l
   caption="Settings panel displaying theme options, subtitle style, and in-app update controls."
 />
 
-## Stable vs. Beta Builds
+## Always Use the Latest Release
 
-| Channel | Best For | Platforms Available |
-| --- | --- | --- |
-| **Stable (`rc-store`)** | Everyday watching with tested fixes | Android APK · Windows x64 `.exe` |
-| **Beta (`developer-builds`)** | Early testing and newest patches | Android APK · Windows x64 & ARM64 (Setup `.exe` & Portable `.zip`) |
+Download the current official build directly from the [Download page](/download/) for both Android (`com.jaggudon.youkata`) and Windows (`x64 .exe`).
 
 ## Failover Download Mirrors
 
@@ -28,7 +25,7 @@ If one host is slow or blocked on your network, pick another mirror on the [Down
 2. **GitLab** (`jitendhull/rc-store`)
 3. **Forgejo** (`git.jitendhull.qzz.io/jitendhull/rc-store`)
 
-> Windows `5.15.4-x64.exe` is currently hosted on GitHub Releases. Beta builds are hosted exclusively on `demisenode/developer-builds`.
+> Windows `5.15.4-x64.exe` is currently hosted on GitHub Releases.
 
 ## Over-the-Air (OTA) & In-App Updates
 

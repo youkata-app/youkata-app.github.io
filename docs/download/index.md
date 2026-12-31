@@ -1,6 +1,6 @@
 ---
 title: Download
-description: Download the latest stable and beta builds of Youkata for Android TV, Android phones/tablets, and Windows desktop.
+description: Download the latest release of Youkata for Android TV, Android phones/tablets, and Windows desktop.
 aside: false
 prev: false
 next: false
@@ -8,7 +8,7 @@ next: false
 
 # Download Youkata
 
-Pick **Stable** for everyday watching, or try **Beta** for the newest fixes plus Windows ARM64 and Portable ZIP builds.
+Always install the latest **Stable** release below for the newest fixes and best compatibility.
 
 <DownloadCenter />
 

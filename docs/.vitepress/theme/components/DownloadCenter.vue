@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, onMounted, ref } from 'vue'
 import { data as initialFeed } from '../../data/releases.data'
-import type { BetaAsset, ReleaseFeed } from '../../data/release-types'
+import type { ReleaseFeed } from '../../data/release-types'
 import { FALLBACK_RELEASE_FEED } from '../../data/releases.fallback'
 
 const feed = ref<ReleaseFeed>(initialFeed ?? FALLBACK_RELEASE_FEED)
@@ -30,16 +30,6 @@ function classifyHost(url: string): 'GitHub' | 'GitLab' | 'Forgejo' {
 const activeAndroidMirror = computed(
   () => feed.value.stable.androidMirrors[activeMirrorIndex.value] ?? feed.value.stable.androidMirrors[0],
 )
-
-const betaGroups = computed(() => {
-  const assets = feed.value.beta?.assets ?? []
-  const byPlatform = (platform: BetaAsset['platform']) => assets.filter((a) => a.platform === platform)
-  return [
-    { id: 'android', title: 'Android TV & Mobile', assets: byPlatform('android') },
-    { id: 'win-x64', title: 'Windows x64', assets: byPlatform('win-x64') },
-    { id: 'win-arm64', title: 'Windows ARM64', assets: byPlatform('win-arm64') },
-  ].filter((group) => group.assets.length > 0)
-})
 
 async function refreshLive() {
   refreshing.value = true
@@ -101,11 +91,10 @@ onMounted(() => {
 
 <template>
   <div class="yk-downloads">
-    <!-- STABLE RELEASE CARD -->
     <section class="yk-card yk-card-stable" aria-labelledby="stable-heading">
       <div class="yk-card-head">
         <div>
-          <span class="yk-pill yk-pill-stable">Stable · Recommended</span>
+          <span class="yk-pill yk-pill-stable">Latest Stable Release</span>
           <h2 id="stable-heading">Youkata v{{ feed.stable.version }}</h2>
         </div>
         <div class="yk-meta-chips">
@@ -117,7 +106,6 @@ onMounted(() => {
       </div>
 
       <div class="yk-primary-grid">
-        <!-- Android APK -->
         <div class="yk-dl-box">
           <div class="yk-dl-title">
             <strong>Android TV, Google TV &amp; Mobile</strong>
@@ -146,7 +134,6 @@ onMounted(() => {
           </div>
         </div>
 
-        <!-- Windows x64 Installer -->
         <div class="yk-dl-box">
           <div class="yk-dl-title">
             <strong>Windows Desktop (x64)</strong>
@@ -160,7 +147,7 @@ onMounted(() => {
             Download for Windows (.exe)
           </a>
           <p class="yk-note">
-            Hosted on GitHub Releases. Need ARM64 or Portable ZIP? See Beta builds below.
+            Hosted on GitHub Releases. Includes automatic in-app update checking.
           </p>
         </div>
       </div>
@@ -176,50 +163,7 @@ onMounted(() => {
         <span class="yk-source-status">
           {{ refreshing ? 'Checking latest release…' : feed.stable.source === 'live' ? 'Synced with rc-store release feed' : 'Showing verified snapshot' }}
         </span>
-        <a href="/changelogs/">Full changelog →</a>
-      </div>
-    </section>
-
-    <!-- BETA / DEVELOPER BUILDS -->
-    <section v-if="feed.beta" class="yk-card yk-card-beta" aria-labelledby="beta-heading">
-      <div class="yk-card-head">
-        <div>
-          <span class="yk-pill yk-pill-beta">Beta · Pre-release</span>
-          <h2 id="beta-heading">{{ feed.beta.name }}</h2>
-        </div>
-        <div class="yk-meta-chips">
-          <span>{{ feed.beta.date }}</span>
-          <span class="yk-mono">{{ feed.beta.tag }}</span>
-        </div>
-      </div>
-
-      <p class="yk-beta-warn">
-        Testing builds include the newest fixes plus Windows ARM64 and Portable ZIP packages. Expect occasional rough edges compared to Stable.
-      </p>
-
-      <div class="yk-beta-grid">
-        <div v-for="group in betaGroups" :key="group.id" class="yk-dl-box">
-          <div class="yk-dl-title">
-            <strong>{{ group.title }}</strong>
-          </div>
-          <div class="yk-beta-links">
-            <a
-              v-for="asset in group.assets"
-              :key="asset.name"
-              :href="asset.url"
-              class="yk-btn yk-btn-alt yk-btn-sm"
-              rel="noopener noreferrer"
-            >
-              <span>{{ asset.label }}</span>
-              <span v-if="asset.size" class="yk-btn-meta">{{ asset.size }}</span>
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <div class="yk-card-foot">
-        <span>Latest <code>youkata-*</code> build from developer-builds</span>
-        <a :href="feed.beta.releaseUrl" target="_blank" rel="noopener noreferrer">View release on GitHub →</a>
+        <a href="/changelogs/">Release notes →</a>
       </div>
     </section>
   </div>
@@ -274,11 +218,6 @@ onMounted(() => {
   color: var(--yk-badge-stable-text);
 }
 
-.yk-pill-beta {
-  background: var(--yk-badge-beta-bg);
-  color: var(--yk-badge-beta-text);
-}
-
 .yk-meta-chips {
   display: flex;
   flex-wrap: wrap;
@@ -304,15 +243,8 @@ onMounted(() => {
   gap: 1rem;
 }
 
-.yk-beta-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1rem;
-}
-
 @media (max-width: 820px) {
-  .yk-primary-grid,
-  .yk-beta-grid {
+  .yk-primary-grid {
     grid-template-columns: 1fr;
   }
 }
@@ -347,20 +279,6 @@ onMounted(() => {
   width: 100%;
   border-radius: 10px;
   padding: 0.78rem 1rem;
-}
-
-.yk-btn-sm {
-  border-radius: 8px;
-  padding: 0.5rem 0.75rem;
-  justify-content: space-between;
-  width: 100%;
-  font-size: 0.85rem;
-}
-
-.yk-btn-meta {
-  font-weight: 500;
-  color: var(--vp-c-text-2);
-  font-size: 0.78rem;
 }
 
 .yk-mirror-row {
@@ -398,18 +316,6 @@ onMounted(() => {
   font-size: 0.8rem;
   line-height: 1.45;
   color: var(--vp-c-text-2);
-}
-
-.yk-beta-warn {
-  margin: 0 0 1rem !important;
-  font-size: 0.9rem;
-  color: var(--vp-c-text-2);
-}
-
-.yk-beta-links {
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
 }
 
 .yk-notes-box {

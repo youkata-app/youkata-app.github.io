@@ -1,11 +1,11 @@
 ---
 title: Changelogs
-description: User-facing release history for Youkata.
+description: Latest release notes for Youkata.
 ---
 
 # Changelogs
 
-Public release notes for Youkata stable builds. For pre-release testing snapshots, browse [developer-builds on GitHub](https://github.com/demisenode/developer-builds/releases).
+Release notes for the current official Youkata build.
 
 ## Youkata v5.15.4
 
@@ -19,19 +19,3 @@ Public release notes for Youkata stable builds. For pre-release testing snapshot
 - **Windows Desktop:** Added automatic in-app update checking and installer support.
 
 [Download v5.15.4](/download/)
-
----
-
-## Youkata v5.15.3
-
-*Released: December 2, 2026*
-
-### Highlights
-- Improved Trakt QR code device-login dialog contrast and colors for better readability on TV screens.
-- General playback reliability fixes and source routing improvements on Android TV.
-
----
-
-## Looking for Beta notes?
-
-Pre-release builds carry commit tags (such as `youkata-v5.15.4-beta.*`) and ship Android APKs plus Windows x64 and ARM64 Setup/Portable packages. Check the [Download page](/download/) for the newest beta build or follow announcements in [Discord](https://discord.gg/hcpskm2aWm).

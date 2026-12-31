@@ -1,9 +1,8 @@
 import type { ReleaseFeed } from './release-types'
 
 /**
- * Verified snapshot captured from demisenode/rc-store server.json
- * and demisenode/developer-builds releases. Used when network fetches
- * fail or hit GitHub rate limits during build or client refresh.
+ * Verified snapshot captured from demisenode/rc-store server.json.
+ * Used when network fetches fail during build or client refresh.
  */
 export const FALLBACK_RELEASE_FEED: ReleaseFeed = {
   stable: {
@@ -44,55 +43,5 @@ export const FALLBACK_RELEASE_FEED: ReleaseFeed = {
     ],
     source: 'fallback',
   },
-  beta: {
-    tag: 'youkata-v5.15.4-beta.20261228-ce634dae',
-    name: 'Youkata v5.15.4 Beta (2026-12-28 · ce634dae)',
-    date: '2026-12-28',
-    releaseUrl:
-      'https://github.com/demisenode/developer-builds/releases/tag/youkata-v5.15.4-beta.20261228-ce634dae',
-    assets: [
-      {
-        name: 'Youkata-v5.15.4-beta.20261228-ce634dae-android.apk',
-        label: 'Android APK',
-        platform: 'android',
-        kind: 'apk',
-        size: '7.5 MB',
-        url: 'https://github.com/demisenode/developer-builds/releases/download/youkata-v5.15.4-beta.20261228-ce634dae/Youkata-v5.15.4-beta.20261228-ce634dae-android.apk',
-      },
-      {
-        name: 'Youkata-v5.15.4-beta.20261228-ce634dae-win-x64-setup.exe',
-        label: 'Setup (.exe)',
-        platform: 'win-x64',
-        kind: 'setup',
-        size: '114.2 MB',
-        url: 'https://github.com/demisenode/developer-builds/releases/download/youkata-v5.15.4-beta.20261228-ce634dae/Youkata-v5.15.4-beta.20261228-ce634dae-win-x64-setup.exe',
-      },
-      {
-        name: 'Youkata-v5.15.4-beta.20261228-ce634dae-win-x64-portable.zip',
-        label: 'Portable (.zip)',
-        platform: 'win-x64',
-        kind: 'portable',
-        size: '116.8 MB',
-        url: 'https://github.com/demisenode/developer-builds/releases/download/youkata-v5.15.4-beta.20261228-ce634dae/Youkata-v5.15.4-beta.20261228-ce634dae-win-x64-portable.zip',
-      },
-      {
-        name: 'Youkata-v5.15.4-beta.20261228-ce634dae-win-arm64-setup.exe',
-        label: 'Setup (.exe)',
-        platform: 'win-arm64',
-        kind: 'setup',
-        size: '115.7 MB',
-        url: 'https://github.com/demisenode/developer-builds/releases/download/youkata-v5.15.4-beta.20261228-ce634dae/Youkata-v5.15.4-beta.20261228-ce634dae-win-arm64-setup.exe',
-      },
-      {
-        name: 'Youkata-v5.15.4-beta.20261228-ce634dae-win-arm64-portable.zip',
-        label: 'Portable (.zip)',
-        platform: 'win-arm64',
-        kind: 'portable',
-        size: '118.5 MB',
-        url: 'https://github.com/demisenode/developer-builds/releases/download/youkata-v5.15.4-beta.20261228-ce634dae/Youkata-v5.15.4-beta.20261228-ce634dae-win-arm64-portable.zip',
-      },
-    ],
-    source: 'fallback',
-  },
-  fetchedAt: '2026-12-30',
+  fetchedAt: '2026-12-31',
 }

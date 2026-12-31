@@ -18,7 +18,7 @@ No. Youkata does **not** host, store, or distribute any media files.
 ### Which devices are supported?
 - **Android TV / Google TV / Fire TV** (Android 5.1 / API 22+)
 - **Android phones & tablets** (Android 5.1 / API 22+, some UI limitations on small screens)
-- **Windows desktop** (x64 Stable; x64 & ARM64 Setup/Portable in Beta)
+- **Windows desktop** (x64 setup installer)
 
 iOS, macOS, and Linux builds are not currently offered.
 
@@ -38,9 +38,6 @@ No. Local watchlists, history, and settings do not migrate automatically. If you
 ---
 
 ## Downloads & Builds
-
-### Should I pick Stable or Beta?
-Pick **Stable** unless you specifically need **Windows ARM64**, a **Portable `.zip`**, or want to test the newest bug fixes early.
 
 ### Why are there 3 download links for Android?
 GitHub, GitLab, and Forgejo mirror the same APK so you can always download even if one host is slow or blocked on your network.

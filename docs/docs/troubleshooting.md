@@ -16,7 +16,7 @@ Most issues come down to device permissions, network blocking, or low-RAM TV har
 - Play Protect may warn because Youkata is distributed outside Google Play. Tap **More details → Install anyway** only if downloaded from our official mirrors.
 
 ### Windows SmartScreen blocks the installer
-- Click **More info → Run anyway** only if you downloaded from `github.com/demisenode/rc-store` or `github.com/demisenode/developer-builds`.
+- Click **More info → Run anyway** only if you downloaded from `github.com/demisenode/rc-store`.
 
 ## Playback & Network Issues
 
@@ -29,7 +29,7 @@ Most issues come down to device permissions, network blocking, or low-RAM TV har
 ### Subtitles look wrong or are missing
 - Check the subtitle track menu inside the player and switch between available tracks.
 - For **ASS/SSA** styling issues, reset custom subtitle text style overrides in Settings and re-test.
-- Update to the latest Stable or Beta build — recent releases fixed font outline rendering and multi-track subtitle selection.
+- Update to the latest release — recent updates fixed font outline rendering and multi-track subtitle selection.
 
 ## Low-RAM Android TV & Fire Stick Tips
 
@@ -42,5 +42,4 @@ Most issues come down to device permissions, network blocking, or low-RAM TV har
 Need help? Join **[Discord](https://discord.gg/hcpskm2aWm)** and include:
 - Your device model (e.g., Fire Stick 4K, Chromecast, Windows 11 x64)
 - Youkata version (found in Settings)
-- Whether you are on **Stable** or **Beta**
 - Crash logs from `Downloads/Youkata_CrashLogs/` on Android if the app crashed

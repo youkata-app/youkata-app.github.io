@@ -1,14 +1,9 @@
 <template>
   <div class="yk-mirror-grid">
-    <a href="https://github.com/demisenode/rc-store/releases" target="_blank" rel="noopener noreferrer" class="yk-mirror-card">
-      <strong>GitHub · Stable Releases</strong>
+    <a href="https://github.com/demisenode/rc-store/releases/latest" target="_blank" rel="noopener noreferrer" class="yk-mirror-card">
+      <strong>GitHub · Latest Release</strong>
       <span>demisenode/rc-store</span>
-      <p>Android APK and Windows x64 installer releases.</p>
-    </a>
-    <a href="https://github.com/demisenode/developer-builds/releases" target="_blank" rel="noopener noreferrer" class="yk-mirror-card">
-      <strong>GitHub · Beta Builds</strong>
-      <span>demisenode/developer-builds</span>
-      <p>Pre-release Android, Windows x64, and ARM64 builds.</p>
+      <p>Latest Android APK and Windows x64 installer.</p>
     </a>
     <a href="https://gitlab.com/jitendhull/rc-store/-/releases" target="_blank" rel="noopener noreferrer" class="yk-mirror-card">
       <strong>GitLab · Mirror</strong>
@@ -19,6 +14,11 @@
       <strong>Forgejo · Backup Mirror</strong>
       <span>git.jitendhull.qzz.io</span>
       <p>Failover Android APK mirror if other hosts are unreachable.</p>
+    </a>
+    <a href="https://youkata.netlify.app" target="_blank" rel="noopener noreferrer" class="yk-mirror-card">
+      <strong>Verify Official Domains</strong>
+      <span>youkata.netlify.app</span>
+      <p>Check any link to confirm it belongs to Youkata.</p>
     </a>
     <a href="https://github.com/youkata-app" target="_blank" rel="noopener noreferrer" class="yk-mirror-card">
       <strong>GitHub Organization</strong>
