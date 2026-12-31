@@ -8,8 +8,8 @@ hero:
   text: Built for the big screen.
   tagline: Stream anime, movies, and TV with D-pad navigation, automatic tracking, soft subtitles, and local-first privacy on Android TV, Android, and Windows.
   image:
-    src: /screenshots/home-tv.webp
-    alt: Youkata Home screen on Android TV showing featured banner and poster shelves
+    src: /screenshots/hero-home.webp
+    alt: Youkata Home screen showing featured banner, Watch Now, and poster shelves
   actions:
     - theme: brand
       text: Download Youkata

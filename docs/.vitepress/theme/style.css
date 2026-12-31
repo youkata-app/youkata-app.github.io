@@ -110,11 +110,41 @@
   border-radius: 6px;
 }
 
-/* Hero image framing */
+/* Hero image framing — sized for 16:9 TV/desktop showcase */
+@media (min-width: 960px) {
+  .VPHero.has-image .main {
+    max-width: 520px;
+  }
+
+  .VPHero.has-image .image {
+    flex: 1 1 560px;
+  }
+
+  .VPHero .image-container {
+    width: 100%;
+    height: auto;
+    min-height: 300px;
+    transform: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .VPHero .image-src {
+    position: relative;
+    top: auto;
+    left: auto;
+    transform: none;
+    width: 100%;
+    max-width: 580px;
+    max-height: none;
+  }
+}
+
 .VPHero .image-src {
   border-radius: 14px;
   border: 1px solid var(--vp-c-border);
-  box-shadow: 0 22px 60px rgba(0, 0, 0, 0.28);
+  box-shadow: 0 22px 60px rgba(0, 0, 0, 0.35);
 }
 
 /* Feature cards polish */
