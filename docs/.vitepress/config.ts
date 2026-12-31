@@ -49,6 +49,7 @@ export default defineConfig({
         items: [
           { text: 'Changelogs', link: '/changelogs/' },
           { text: 'Privacy Policy', link: '/privacy/' },
+          { text: 'DMCA Notice', link: '/dmca/' },
           { text: 'Trakt Notice', link: '/trakt-notice/' },
           { text: 'Discord Community', link: 'https://discord.gg/hcpskm2aWm' },
         ],
@@ -83,7 +84,7 @@ export default defineConfig({
 
     footer: {
       message:
-        'Youkata does not host or store media files. Youkata uses Trakt but is not endorsed or certified by Trakt.<br /><a href="/privacy/">Privacy Policy</a> · <a href="/trakt-notice/">Trakt Notice</a> · <a href="https://discord.gg/hcpskm2aWm" target="_blank" rel="noreferrer">Discord</a>',
+        'Youkata does not host or store media files. Youkata uses Trakt but is not endorsed or certified by Trakt.<br /><a href="/privacy/">Privacy Policy</a> · <a href="/dmca/">DMCA</a> · <a href="/trakt-notice/">Trakt Notice</a> · <a href="https://discord.gg/hcpskm2aWm" target="_blank" rel="noreferrer">Discord</a>',
       copyright: 'Copyright © 2026 Youkata',
     },
 
@@ -119,6 +120,7 @@ function defaultSidebar() {
       items: [
         { text: 'FAQ', link: '/faq/' },
         { text: 'Privacy Policy', link: '/privacy/' },
+        { text: 'DMCA Notice', link: '/dmca/' },
         { text: 'Trakt Notice', link: '/trakt-notice/' },
       ],
     },
