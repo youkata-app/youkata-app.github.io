@@ -10,6 +10,7 @@ Real Android TV screenshots live in `docs/public/screenshots/` (1280×720 WebP):
 | `screenshots/search-keyboard-tv.webp` | Live (TV capture) | Home gallery, Navigation |
 | `screenshots/settings-subtitles-tv.webp` | Live (TV capture) | Home gallery, Playback & Subtitles |
 | `screenshots/settings-playback-tv.webp` | Live (TV capture) | Playback & Subtitles |
+| `screenshots/mylist-anilist-tv.webp` | Live (TV capture) | Home gallery, Tracking & Sync |
 
 Remaining placeholder SVGs in `docs/public/placeholders/`:
 

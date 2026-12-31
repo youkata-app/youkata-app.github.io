@@ -60,6 +60,11 @@ features:
 
   <div class="yk-gallery-grid">
     <ScreenshotFrame
+      src="/screenshots/mylist-anilist-tv.webp"
+      alt="Youkata MyList synced with AniList on Android TV"
+      caption="MyList synced with AniList showing watch status tabs and episode progress bars."
+    />
+    <ScreenshotFrame
       src="/screenshots/show-details-tv.webp"
       alt="Youkata show details modal on Android TV"
       caption="Show details modal with rating, synopsis, episode selector, Play Episode, and Watchlist controls."
@@ -78,6 +83,11 @@ features:
       src="/screenshots/settings-subtitles-tv.webp"
       alt="Youkata subtitle and stream settings on Android TV"
       caption="Settings sidebar featuring Subtitle Language, Subtitle Style, ASS animation quality, and stream preferences."
+    />
+    <ScreenshotFrame
+      src="/screenshots/settings-playback-tv.webp"
+      alt="Youkata playback and auto-skip settings on Android TV"
+      caption="Playback controls for Auto Skip Delay, Skip Filler, Video Scaling, Video Quality, and Seek Value."
     />
   </div>
 
