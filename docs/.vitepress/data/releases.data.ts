@@ -1,7 +1,7 @@
 import type { MirrorAsset, ReleaseFeed, StableRelease } from './release-types'
 import { FALLBACK_RELEASE_FEED } from './releases.fallback'
 
-const SERVER_JSON_URL = 'https://raw.githubusercontent.com/demisenode/rc-store/main/server.json'
+const SERVER_JSON_URL = 'https://raw.githubusercontent.com/youkata-app/rc-store/main/youkata-server.json'
 const ALLOWED_HOSTS = new Set(['github.com', 'gitlab.com', 'git.jitendhull.qzz.io'])
 
 function isSafeDownloadUrl(raw: unknown): raw is string {

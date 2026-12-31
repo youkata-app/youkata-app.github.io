@@ -16,7 +16,7 @@ Most issues come down to device permissions, network blocking, or low-RAM TV har
 - Play Protect may warn because Youkata is distributed outside Google Play. Tap **More details → Install anyway** only if downloaded from our official mirrors.
 
 ### Windows SmartScreen blocks the installer
-- Click **More info → Run anyway** only if you downloaded from `github.com/demisenode/rc-store`.
+- Click **More info → Run anyway** only if you downloaded from `github.com/youkata-app/rc-store`.
 
 ## Playback & Network Issues
 
@@ -33,7 +33,7 @@ Most issues come down to device permissions, network blocking, or low-RAM TV har
 
 ## Low-RAM Android TV & Fire Stick Tips
 
-- Youkata v5.15.4 enables `largeHeap` and bounded buffers for low-memory TV sticks.
+- Youkata v1.0.0 enables `largeHeap` and bounded buffers for low-memory TV sticks.
 - Turn down extra UI animations in **Settings** if navigation feels sluggish on older hardware.
 - Close background streaming apps or restart your TV periodically.
 

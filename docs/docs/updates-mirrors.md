@@ -21,13 +21,13 @@ Download the current official build directly from the [Download page](/download/
 
 If one host is slow or blocked on your network, pick another mirror on the [Download page](/download/):
 
-1. **GitHub** (`demisenode/rc-store`)
+1. **GitHub** (`youkata-app/rc-store`)
 2. **GitLab** (`jitendhull/rc-store`)
 3. **Forgejo** (`git.jitendhull.qzz.io/jitendhull/rc-store`)
 
-> Windows `5.15.4-x64.exe` is currently hosted on GitHub Releases.
+> Windows installers and portable zips (x64 & ARM64) are hosted on GitHub Releases only.
 
 ## Over-the-Air (OTA) & In-App Updates
 
-- **In-app update check:** Youkata checks the public release feed (`server.json`) to notify you when a newer Android or Windows version is ready.
+- **In-app update check:** Youkata checks the public release feed (`youkata-server.json`) to notify you when a newer Android or Windows version is ready.
 - **OTA UI bundle updates:** Small UI and compatibility fixes can roll out without forcing a full APK reinstall every time.

@@ -34,7 +34,7 @@ const activeAndroidMirror = computed(
 async function refreshLive() {
   refreshing.value = true
   try {
-    const res = await fetch('https://raw.githubusercontent.com/demisenode/rc-store/main/server.json', {
+    const res = await fetch('https://raw.githubusercontent.com/youkata-app/rc-store/main/youkata-server.json', {
       cache: 'no-store',
     })
     if (res.ok) {
