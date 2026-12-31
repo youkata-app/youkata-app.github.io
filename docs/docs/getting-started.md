@@ -49,9 +49,15 @@ Youkata is designed primarily for 10-foot TV screens and D-pad remotes. It runs 
 3. Launch **Youkata**.
 
 <ScreenshotFrame
-  src="/placeholders/screenshot-windows-desktop.svg"
-  alt="Windows desktop app placeholder"
-  caption="Youkata desktop window on Windows 11/10 (1280×720)."
+  src="/screenshots/windows-anime.webp"
+  alt="Youkata Anime Home screen on Windows desktop"
+  caption="Youkata desktop in Anime (Auto Source) mode with featured banner and Recently Released shelf."
+/>
+
+<ScreenshotFrame
+  src="/screenshots/windows-movies-tv.webp"
+  alt="Youkata Movies and TV mode on Windows desktop"
+  caption="Youkata desktop in Movies & TV mode with Now Playing and Resume shelves."
 />
 
 ## Moving from AnimeTV to Youkata

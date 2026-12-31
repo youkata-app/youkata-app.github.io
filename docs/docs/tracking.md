@@ -8,15 +8,21 @@ description: Connect Trakt, AniList, and MyAnimeList to sync watchlists, Continu
 Youkata connects directly from your device to **Trakt**, **AniList**, and **MyAnimeList**. No developer-operated server stores your account tokens or watch history.
 
 <ScreenshotFrame
-  src="/screenshots/mylist-anilist-tv.webp"
-  alt="Youkata MyList synced with AniList on Android TV"
-  caption="MyList synced with AniList showing Current, Planning, Completed, Dropped, Paused, and Repeating tabs with progress bars."
+  src="/screenshots/tracking-trakt-qr.webp"
+  alt="Youkata Trakt QR code pairing modal and Integration settings"
+  caption="Settings → Integration showing Trakt QR pairing, AniList, MyAnimeList, and Simkl options."
 />
 
 <ScreenshotFrame
-  src="/placeholders/screenshot-tracking-trakt.svg"
-  alt="Trakt QR pairing placeholder"
-  caption="Trakt QR pairing modal slot — capture on Windows desktop inside Settings → Integration."
+  src="/screenshots/tracking-trakt-mylist.webp"
+  alt="Youkata MyList synced with Trakt Movies and Shows"
+  caption="Trakt Movies & Shows MyList showing Continue, Watchlist, and Watched tabs with progress bars."
+/>
+
+<ScreenshotFrame
+  src="/screenshots/mylist-anilist-tv.webp"
+  alt="Youkata MyList synced with AniList on Android TV"
+  caption="MyList synced with AniList showing Current, Planning, Completed, Dropped, Paused, and Repeating tabs with progress bars."
 />
 
 ## Supported Trackers

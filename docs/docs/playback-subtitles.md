@@ -8,15 +8,21 @@ description: Customize video playback speed, display scaling, auto-skip rules, A
 Youkata gives you full control over how episodes and movies play — tuned for TV viewing comfort and clear subtitles.
 
 <ScreenshotFrame
-  src="/screenshots/settings-playback-tv.webp"
-  alt="Youkata playback and auto-skip settings on Android TV"
-  caption="Playback Settings with Auto Skip Delay, Skip Filler, Video Scaling, Video Quality, and Seek Value."
+  src="/screenshots/player-skip-intro.webp"
+  alt="Youkata video player with ASS karaoke subtitles and Skip Intro button"
+  caption="Active playback showing styled ASS karaoke subtitles and the Skip Intro button."
 />
 
 <ScreenshotFrame
-  src="/placeholders/screenshot-player-subtitles.svg"
-  alt="Active video player and soft subtitles placeholder"
-  caption="Active playback frame slot — capture from a non-DRM desktop or demo video scene."
+  src="/screenshots/player-hud-softsub.webp"
+  alt="Youkata player controls with softsub English and Japanese badges"
+  caption="Player controls overlay showing SOFTSUB ENGLISH / JAPANESE badges, seek bar, and episode strip."
+/>
+
+<ScreenshotFrame
+  src="/screenshots/settings-playback-tv.webp"
+  alt="Youkata playback and auto-skip settings on Android TV"
+  caption="Playback Settings with Auto Skip Delay, Skip Filler, Video Scaling, Video Quality, and Seek Value."
 />
 
 ## Auto-Skip Controls

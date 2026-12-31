@@ -1,25 +1,28 @@
 # Screenshots & Remaining Placeholders Checklist
 
-Real Android TV screenshots live in `docs/public/screenshots/` (1280×720 WebP):
+Real screenshots live in `docs/public/screenshots/` (WebP):
 
-| File | Status | Used On |
+| File | Source | Used On |
 | --- | --- | --- |
-| `screenshots/home-tv.webp` | Live (TV capture) | Home hero, Getting Started |
-| `screenshots/show-details-tv.webp` | Live (TV capture) | Home gallery |
-| `screenshots/airing-schedule-tv.webp` | Live (TV capture) | Home gallery, Navigation |
-| `screenshots/search-keyboard-tv.webp` | Live (TV capture) | Home gallery, Navigation |
-| `screenshots/settings-subtitles-tv.webp` | Live (TV capture) | Home gallery, Playback & Subtitles |
-| `screenshots/settings-playback-tv.webp` | Live (TV capture) | Playback & Subtitles |
-| `screenshots/mylist-anilist-tv.webp` | Live (TV capture) | Home gallery, Tracking & Sync |
-| `screenshots/mobile-home.webp` | Live (Phone capture) | Getting Started |
+| `screenshots/home-tv.webp` | Android TV | Home hero, Getting Started |
+| `screenshots/show-details-tv.webp` | Android TV | Home gallery |
+| `screenshots/airing-schedule-tv.webp` | Android TV | Home gallery, Navigation |
+| `screenshots/search-keyboard-tv.webp` | Android TV | Navigation |
+| `screenshots/settings-subtitles-tv.webp` | Android TV | Home gallery, Playback & Subtitles |
+| `screenshots/settings-playback-tv.webp` | Android TV | Playback & Subtitles |
+| `screenshots/mylist-anilist-tv.webp` | Android TV | Tracking & Sync |
+| `screenshots/mobile-home.webp` | Android Phone | Getting Started |
+| `screenshots/windows-anime.webp` | Windows Desktop | Getting Started |
+| `screenshots/windows-movies-tv.webp` | Windows Desktop | Home gallery, Getting Started |
+| `screenshots/player-skip-intro.webp` | Windows Desktop | Home gallery, Playback & Subtitles |
+| `screenshots/player-hud-softsub.webp` | Windows Desktop | Playback & Subtitles |
+| `screenshots/tracking-trakt-qr.webp` | Windows Desktop | Tracking & Sync |
+| `screenshots/tracking-trakt-mylist.webp` | Windows Desktop | Home gallery, Tracking & Sync |
 
-Remaining placeholder SVGs in `docs/public/placeholders/`:
+Remaining placeholder SVG (held until next release):
 
 | File | Dimensions | Used On | What to Capture |
 | --- | --- | --- | --- |
-| `screenshot-player-subtitles.svg` | 1280×720 | Playback & Subtitles | Active playback with ASS/VTT subtitles (TV `screencap` returns black for hardware video overlay — capture from desktop or demo scene) |
-| `screenshot-tracking-trakt.svg` | 1280×720 | Tracking & Sync | Unlinked Integration / Trakt QR pairing screen (no personal username visible) |
-| `screenshot-windows-desktop.svg` | 1280×720 | Getting Started | Youkata Windows desktop app window |
 | `screenshot-updates-settings.svg` | 1280×720 | Updates & Mirrors | Settings panel showing in-app update dialog |
 
 > Tip: Export replacements as WebP (`-quality 84`) for fast loading across GitHub Pages, Cloudflare Pages, and Vercel.

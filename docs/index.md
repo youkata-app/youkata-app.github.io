@@ -55,14 +55,24 @@ features:
   <div class="yk-section-head">
     <LatestBadge />
     <h2 style="margin-top: 1rem;">Screenshots</h2>
-    <p>Captured directly on Android TV (1080p). Desktop, phone, active playback, and tracking slots stay labeled until captured.</p>
+    <p>Real captures across Android TV, Android phone, and Windows desktop — anime, movies, TV, tracking, and ASS karaoke playback.</p>
   </div>
 
   <div class="yk-gallery-grid">
     <ScreenshotFrame
-      src="/screenshots/mylist-anilist-tv.webp"
-      alt="Youkata MyList synced with AniList on Android TV"
-      caption="MyList synced with AniList showing watch status tabs and episode progress bars."
+      src="/screenshots/windows-movies-tv.webp"
+      alt="Youkata Movies and TV mode on Windows desktop"
+      caption="Windows desktop in Movies & TV mode with featured hero, Now Playing, and Resume shelves."
+    />
+    <ScreenshotFrame
+      src="/screenshots/player-skip-intro.webp"
+      alt="Youkata playback with dual ASS karaoke subtitles and Skip Intro button"
+      caption="Styled ASS karaoke subtitles (romaji + English) with live Skip Intro detection."
+    />
+    <ScreenshotFrame
+      src="/screenshots/tracking-trakt-mylist.webp"
+      alt="Youkata Trakt Movies and Shows MyList sync"
+      caption="Trakt sync showing Continue, Watchlist, and Watched shelves with progress bars."
     />
     <ScreenshotFrame
       src="/screenshots/show-details-tv.webp"
@@ -75,19 +85,9 @@ features:
       caption="Daily Airing Schedule grid showing release times and crisp D-pad focus."
     />
     <ScreenshotFrame
-      src="/screenshots/search-keyboard-tv.webp"
-      alt="Youkata TV search keyboard and filters"
-      caption="On-screen TV virtual keyboard, numpad, and Filter button for fast remote searching."
-    />
-    <ScreenshotFrame
       src="/screenshots/settings-subtitles-tv.webp"
       alt="Youkata subtitle and stream settings on Android TV"
       caption="Settings sidebar featuring Subtitle Language, Subtitle Style, ASS animation quality, and stream preferences."
-    />
-    <ScreenshotFrame
-      src="/screenshots/settings-playback-tv.webp"
-      alt="Youkata playback and auto-skip settings on Android TV"
-      caption="Playback controls for Auto Skip Delay, Skip Filler, Video Scaling, Video Quality, and Seek Value."
     />
   </div>
 
