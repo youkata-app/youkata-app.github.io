@@ -29,9 +29,9 @@ Youkata works on **Android TV / Google TV / Fire TV**, **Android phones & tablet
 3. Complete installation and open **Youkata**.
 
 <ScreenshotFrame
-  src="/placeholders/screenshot-mobile-ui.svg"
-  alt="Android phone and tablet UI placeholder"
-  caption="Portrait Android phone/tablet screenshot slot (720×1280)."
+  src="/screenshots/mobile-home.webp"
+  alt="Youkata running on Android phone"
+  caption="Youkata Home screen on Android phone showing featured banner, shelves, and bottom navigation pill."
   portrait
 />
 
