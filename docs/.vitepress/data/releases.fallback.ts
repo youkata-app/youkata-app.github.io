@@ -32,12 +32,12 @@ export const FALLBACK_RELEASE_FEED: ReleaseFeed = {
         size: '7.5 MB',
       },
     ],
-    windowsSize: '107.3 MB',
+    windowsSize: '108.2 MB',
     windowsUrl: 'https://github.com/youkata-app/rc-store/releases/download/youkata-1.0.1/youkata-1.0.1-setup.exe',
     windowsDownloads: [
       {
         label: 'x64 Installer (.exe)',
-        detail: '107.3 MB',
+        detail: '108.2 MB',
         url: 'https://github.com/youkata-app/rc-store/releases/download/youkata-1.0.1/youkata-1.0.1-setup.exe',
       },
       {
