@@ -9,7 +9,7 @@ Release notes for the current official Youkata build.
 
 ## Youkata v1.0.1
 
-*Released: January 1, 2027 · Android APK (7.5 MB)*
+*Released: January 1, 2027 · Android APK (7.5 MB), Windows (x64 / ARM64) & Linux (x64 / ARM64 .deb & .tar.gz)*
 
 Small patch focusing on parental controls actually doing their job, smoother TV scrolling, and fewer AniList hiccups on cold start.
 
